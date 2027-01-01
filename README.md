@@ -21,6 +21,8 @@ Tasks and theme preferences stay in localStorage under `taskflow.tasks` and `tas
 
 New visitors start with five editable examples. Deleting all tasks keeps the list empty across reloads.
 
-## Components
+## Ion UI attribution
 
-The button, badge, progress bar, tabs and dot matrix background in `src/components/ui/` are adapted from [Ion UI](https://github.com/amirvishwas/ion-ui). See the [Ion UI license](src/components/ui/LICENSE).
+TaskFlow uses a button, badge, progress bar, tabs and dot matrix background adapted from [Ion UI](https://github.com/amirvishwas/ion-ui) by [Amir Vishwas](https://github.com/amirvishwas).
+
+These [components](src/components/ui/) are distributed under the [MIT License](src/components/ui/LICENSE). Copyright © 2026–2027 Amir Vishwas.
