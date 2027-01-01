@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-page: #faf9f6;
+  --color-panel: #fff;
+  --color-line: #e9e6df;
+  --color-ink: #272924;
+  --color-muted: #696b65;
+  --color-accent: #c64b25;
+}
+.dark {
+  color-scheme: dark;
+  --color-page: #181918;
+  --color-panel: #232522;
+  --color-line: #3d403a;
+  --color-ink: #f8f6ef;
+  --color-muted: #b6baaf;
+}
+body { font-family: "Segoe UI", system-ui, sans-serif; }
+.wrap { width: min(880px, 92%); margin-inline: auto; }
+button { cursor: pointer; transition: background-color .15s, color .15s; }
+button:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 3px solid #ed935e; outline-offset: 2px; }
+.primary { @apply inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-4 py-3 text-sm font-semibold text-white shadow-xs hover:bg-orange-800; }
+.icon { @apply grid size-9 place-items-center rounded-full text-muted hover:bg-page hover:text-orange-600; }
+.check { @apply grid size-6 place-items-center rounded-full border-2 border-stone-400 hover:border-orange-500; }
+.check[aria-checked=true] { @apply border-emerald-600 bg-emerald-600 text-white; }
+.badge { @apply inline-flex w-fit items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold; }
+.High { @apply bg-rose-50 text-rose-700; }
+.Medium { @apply bg-amber-50 text-amber-800; }
+.Low { @apply bg-teal-50 text-teal-800; }
+.dark .badge { background: color-mix(in srgb, currentColor 12%, transparent); }
+.dark .High { color: #ff9f9f; }
+.dark .Medium { color: #fcd482; }
+.dark .Low { color: #8bddc3; }
+label { @apply grid gap-2 text-sm font-semibold; }
+input, select { @apply min-w-0 rounded-lg border border-line bg-page p-3 text-base font-normal; }
